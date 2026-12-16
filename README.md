@@ -7,7 +7,7 @@ patterns using Power BI, Power Query and DAX.
 
 ## 📊 Dashboard Preview
 
-![HR Analytics Dashboard](Dashboard_Preview.png)
+![HR Analytics Dashboard](Dashboard_Preview.png.png)
 
 ## 📌 Project Overview
 
@@ -112,8 +112,9 @@ demographic factors.
 
 | File | Description |
 |---|---|
-| HR_Analytics_Dashboard.pbix | Power BI dashboard |
-| Dashboard_Preview.png | Dashboard screenshot |
+| HR_Analytics.pbix | Interactive Power BI dashboard |
+| HR_Analytics.csv | Employee dataset |
+| Dashboard_Preview.png.png | Dashboard screenshot |
 | README.md | Project documentation |
 
 ## 🚀 How to Run
